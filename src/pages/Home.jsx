@@ -21,18 +21,18 @@ export default function Home() {
         <div style={card}><h3>Express</h3><p>24 Hours | +Rs 250</p><p>Priority Delivery</p></div>
         <div style={card}><h3>Overnight</h3><p>Same City | +Rs 500</p><p>Subah book, shaam deliver</p></div>
       </div>
-      <h2 style={{ marginTop: 24 }}>SwiftX vs TCS vs 【entity-DHL¦canonical_name=DHL】 (Karachi-Lahore, 1kg)</h2>
+      <h2 style={{ marginTop: 24 }}>SwiftX vs TCS vs DHL (Karachi-Lahore, 1kg)</h2>
       <table style={{ width: '100%', background: '#fff', borderCollapse: 'collapse' }}>
         <tbody>
           <tr style={{ background: '#ECFDF5' }}><th style={th}>Service</th><th style={th}>Price</th><th style={th}>Time</th></tr>
           <tr><td style={td}><b>SwiftX</b></td><td style={td}>Rs 570</td><td style={td}>24h</td></tr>
           <tr><td style={td}>TCS</td><td style={td}>Rs 650</td><td style={td}>2-3 Din</td></tr>
-          <tr><td style={td}>【entity-DHL¦canonical_name=DHL】</td><td style={td}>Rs 1200</td><td style={td}>1-2 Din</td></tr>
+          <tr><td style={td}>DHL </td><td style={td}>Rs 1200</td><td style={td}>1-2 Din</td></tr>
         </tbody>
       </table>
       <div style={{ background: '#fff', padding: 20, borderRadius: 8, marginTop: 20 }}>
         <h3>Why SwiftX?</h3>
-        <p>TCS slow hai, 【entity-DHL¦canonical_name=DHL】 mehenga hai. SwiftX Pakistan ke liye bana hai: Live Price, 【entity-JazzCash¦canonical_name=JazzCash】 / COD, WhatsApp Tracking.</p>
+        <p>TCS slow hai, DHL mehenga hai. SwiftX Pakistan ke liye bana hai: Live Price,name=JazzCash】 / COD, WhatsApp Tracking.</p>
       </div>
     </div>
   )

@@ -25,19 +25,19 @@ export default function Home() {
       <h2 className="section-title">Services</h2>
       <div className="grid3">
         <div className="card">
-          <div className="icon"></div>
+          <div className="icon">📦</div>
           <h3>Standard</h3>
           <p className="muted">2-3 Din delivery • COD + Tracking</p>
           <div className="price">Rs 250 se shuru</div>
         </div>
         <div className="card">
-          <div className="icon"></div>
+          <div className="icon">⚡</div>
           <h3>Express</h3>
           <p className="muted">24 Hours delivery • Priority</p>
           <div className="price">+ Rs 250</div>
         </div>
         <div className="card">
-          <div className="icon"></div>
+          <div className="icon">🌙</div>
           <h3>Overnight</h3>
           <p className="muted">Same City • Subah book, shaam deliver</p>
           <div className="price">+ Rs 500</div>
@@ -50,7 +50,7 @@ export default function Home() {
       
       <div className="compare">
         <div className="compare-row best">
-          <span><b>⚡ SwiftX</b> <span style={{fontSize:12,color:'#059669'}}>• BEST VALUE</span></span>
+          <span><b> SwiftX</b> <span style={{fontSize:12,color:'#059669'}}>• BEST VALUE</span></span>
           <span><b>Rs 570</b></span>
           <span className="pill">24h</span>
         </div>

@@ -9,7 +9,7 @@ export default function Home() {
       <section className="hero">
         <span className="hero-eyebrow">PAKISTAN'S FASTEST DELIVERY</span>
         <h1>Karachi se Khyber tak,<br />24-72 hours delivery</h1>
-        <p>Live price, no hidden charges. COD, 【entity-JazzCash¦canonical_name=JazzCash】 aur 【entity-WhatsApp¦canonical_name=WhatsApp】 tracking ke saath.</p>
+        <p>Live price, no hidden charges. COD.</p>
         <div className="track-row">
           <input placeholder="Tracking ID - SX-284739" value={trackId} onChange={e => setTrackId(e.target.value)} />
           <button onClick={() => navigate('/track')}>Track</button>

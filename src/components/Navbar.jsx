@@ -21,7 +21,7 @@ export default function Navbar() {
           {state.user ? <button onClick={logout} className="btn-white">Logout</button> :
           <>
             <Link to="/login">Login</Link>
-            <Link to="/signup" className="btn-white">Signup</Link>
+            <Link to="/signup" className="btn-green">Signup</Link>
           </>}
         </div>
       </div>
